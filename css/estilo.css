@@ -1,18 +1,20 @@
-@charset "UTF-8"
+@charset "UTF-8";
 @import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap');
 @font-face {
-	font-family: 'FonteLogo';
-	src: url("../_fonts/bubblegum-sans-regular.otf");
+    font-family: 'FonteLogo';
+    src: url("../fonts/bubblegum-sans-regular.otf");
 }
+
 body{
 	font-family: Arial, Helvetica, sans-serif;
 	background-color: #606060;
-	color: rgba (0,0,0,1);
+	color: rgba(0,0,0,1);
 	}
 	div#interface{
+		position: relative;
 		width: 900px;
 		background-color: #ffffff;
-		margin: -20px auto 0px auto;
+		margin: 20px auto 0px auto;
 		box-shadow: 0px 0px 10px rgba(0,0,0,.5);
 		padding: 10px;
 	}
@@ -31,13 +33,13 @@ body{
 
 header#cabecalho img#icone {
 	position: absolute;
-	left: 780px;
-	top: 70px;
+	left: 650px;
+	top: 55px;
 }
 header#cabecalho {
 	border-bottom: 1px #606060 solid;
 	height: 150px;
-	background: url("../_imagens/glass-logo-peq.jpg") no-repeat 0px 80px;
+	background: url("../imagens/glass-logo-peq.jpg") no-repeat 0px 80px;
 
 }
 header#cabecalho h1{
@@ -90,13 +92,15 @@ header#cabecalho h2 {
 	list-style: none;
 	text-transform: uppercase;
 	position: absolute;
-	top: -20px;
-	left: 300px;	
+	top: 0;
+	right: 0;
+	margin: 0;
+	padding: 0;	
 	}
 	nav#menu li {
 	display: inline-block;
 	background-color: #dddddd;
-	padding: 10px;
+	padding: 0px;
 	margin: 2px;
 	transition: background-color 1s;
 	}
@@ -107,6 +111,8 @@ header#cabecalho h2 {
 	display: none;
 	}
 	nav#menu a {
+	display: block;
+	padding: 10px;
 	color: #000000;
 	text-decoration:none;
 	}
@@ -121,6 +127,7 @@ header#cabecalho h2 {
 		float: left;
 		border-right: 1px solid #606060;
 		padding-right: 15px;
+		padding-bottom: 20px;
 	}
 
 	article#noticia-principal h2 {
@@ -226,4 +233,32 @@ header#cabecalho h2 {
 	}
 	footer#rodape p {
 		text-align: center;
+		margin-top: 20px;
+    	padding-top: 10px;
 	}
+
+	video {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+div#tv,
+div#tv-dois {
+    padding: 8px;
+    background-color: #dddddd;
+    border-radius: 8px;
+    box-shadow: 2px 2px 6px rgba(0,0,0,.5);
+}
+
+div#tv {
+    margin: 25px 0 30px 0;   /* espaço acima e abaixo do vídeo */
+}
+
+div#tv-dois {
+    margin: 10px 0 20px 0;
+}
+
+div#tv video,
+div#tv-dois video {
+    border-radius: 4px;
